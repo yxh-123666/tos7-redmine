@@ -1,0 +1,181 @@
+[zh-cn]
+name = "Redmine"
+auth = "yyy"
+descript = "Redmine 是一款灵活的项目管理系统，提供问题跟踪、甘特图和日历、Wiki、论坛、工时统计以及基于角色的权限控制，支持同时管理多个项目。本安装包使用内置的 SQLite 数据库，适合个人和小团队使用。"
+release_note = "1. 首次发布。"
+important = "首次启动要初始化数据库，可能需要几分钟。默认账号 admin，密码 admin，首次登录时会要求修改密码，之后在“管理”页面“载入默认设置”。如不希望未登录的访客查看项目，请在“管理 → 配置 → 认证”中勾选“要求认证”。本安装包未配置邮件发送。本应用为社区打包，与 Redmine 官方无关；Redmine 是开源软件，遵循 GPL-2.0-or-later 许可证。"
+
+[zh-hk]
+name = "Redmine"
+auth = "yyy"
+descript = "Redmine 是一款靈活的專案管理系統，提供問題追蹤、甘特圖和日曆、Wiki、論壇、工時統計以及基於角色的權限控制，支援同時管理多個專案。本安裝套件使用內建的 SQLite 資料庫，適合個人和小團隊使用。"
+release_note = "1. 首次發佈。"
+important = "首次啟動要初始化資料庫，可能需要幾分鐘。預設帳號 admin，密碼 admin，首次登入時會要求修改密碼，之後在「網站管理」頁面「載入預設組態」。如不希望未登入的訪客查看專案，請在「網站管理 → 設定 → 驗證」中勾選「需要驗證」。本安裝套件未配置郵件發送。本應用為社群打包，與 Redmine 官方無關；Redmine 是開源軟件，遵循 GPL-2.0-or-later 授權條款。"
+
+[en-us]
+name = "Redmine"
+auth = "yyy"
+descript = "Redmine is a flexible project management web application. It offers issue tracking, Gantt charts and calendars, wikis, forums, time tracking and role-based access control across multiple projects. This package runs it with the built-in SQLite database, suited to individuals and small teams."
+release_note = "1. Initial release."
+important = "The first start prepares the database and can take several minutes. Default login: admin / admin; Redmine asks for a new password at the first sign-in. Then load the default configuration under Administration. Projects are readable without login unless you tick Authentication required under Administration, Settings, Authentication. E-mail sending is not configured in this package. Community package, not affiliated with the Redmine project. Redmine is open-source software under the GPL-2.0-or-later license."
+
+[ko-kr]
+name = "Redmine"
+auth = "yyy"
+descript = "Redmine is a flexible project management web application. It offers issue tracking, Gantt charts and calendars, wikis, forums, time tracking and role-based access control across multiple projects. This package runs it with the built-in SQLite database, suited to individuals and small teams."
+release_note = "1. Initial release."
+important = "The first start prepares the database and can take several minutes. Default login: admin / admin; Redmine asks for a new password at the first sign-in. Then load the default configuration under Administration. Projects are readable without login unless you tick Authentication required under Administration, Settings, Authentication. E-mail sending is not configured in this package. Community package, not affiliated with the Redmine project. Redmine is open-source software under the GPL-2.0-or-later license."
+
+[ja-jp]
+name = "Redmine"
+auth = "yyy"
+descript = "Redmine is a flexible project management web application. It offers issue tracking, Gantt charts and calendars, wikis, forums, time tracking and role-based access control across multiple projects. This package runs it with the built-in SQLite database, suited to individuals and small teams."
+release_note = "1. Initial release."
+important = "The first start prepares the database and can take several minutes. Default login: admin / admin; Redmine asks for a new password at the first sign-in. Then load the default configuration under Administration. Projects are readable without login unless you tick Authentication required under Administration, Settings, Authentication. E-mail sending is not configured in this package. Community package, not affiliated with the Redmine project. Redmine is open-source software under the GPL-2.0-or-later license."
+
+[de-de]
+name = "Redmine"
+auth = "yyy"
+descript = "Redmine is a flexible project management web application. It offers issue tracking, Gantt charts and calendars, wikis, forums, time tracking and role-based access control across multiple projects. This package runs it with the built-in SQLite database, suited to individuals and small teams."
+release_note = "1. Initial release."
+important = "The first start prepares the database and can take several minutes. Default login: admin / admin; Redmine asks for a new password at the first sign-in. Then load the default configuration under Administration. Projects are readable without login unless you tick Authentication required under Administration, Settings, Authentication. E-mail sending is not configured in this package. Community package, not affiliated with the Redmine project. Redmine is open-source software under the GPL-2.0-or-later license."
+
+[fr-fr]
+name = "Redmine"
+auth = "yyy"
+descript = "Redmine is a flexible project management web application. It offers issue tracking, Gantt charts and calendars, wikis, forums, time tracking and role-based access control across multiple projects. This package runs it with the built-in SQLite database, suited to individuals and small teams."
+release_note = "1. Initial release."
+important = "The first start prepares the database and can take several minutes. Default login: admin / admin; Redmine asks for a new password at the first sign-in. Then load the default configuration under Administration. Projects are readable without login unless you tick Authentication required under Administration, Settings, Authentication. E-mail sending is not configured in this package. Community package, not affiliated with the Redmine project. Redmine is open-source software under the GPL-2.0-or-later license."
+
+[it-it]
+name = "Redmine"
+auth = "yyy"
+descript = "Redmine is a flexible project management web application. It offers issue tracking, Gantt charts and calendars, wikis, forums, time tracking and role-based access control across multiple projects. This package runs it with the built-in SQLite database, suited to individuals and small teams."
+release_note = "1. Initial release."
+important = "The first start prepares the database and can take several minutes. Default login: admin / admin; Redmine asks for a new password at the first sign-in. Then load the default configuration under Administration. Projects are readable without login unless you tick Authentication required under Administration, Settings, Authentication. E-mail sending is not configured in this package. Community package, not affiliated with the Redmine project. Redmine is open-source software under the GPL-2.0-or-later license."
+
+[es-es]
+name = "Redmine"
+auth = "yyy"
+descript = "Redmine is a flexible project management web application. It offers issue tracking, Gantt charts and calendars, wikis, forums, time tracking and role-based access control across multiple projects. This package runs it with the built-in SQLite database, suited to individuals and small teams."
+release_note = "1. Initial release."
+important = "The first start prepares the database and can take several minutes. Default login: admin / admin; Redmine asks for a new password at the first sign-in. Then load the default configuration under Administration. Projects are readable without login unless you tick Authentication required under Administration, Settings, Authentication. E-mail sending is not configured in this package. Community package, not affiliated with the Redmine project. Redmine is open-source software under the GPL-2.0-or-later license."
+
+[hu-hu]
+name = "Redmine"
+auth = "yyy"
+descript = "Redmine is a flexible project management web application. It offers issue tracking, Gantt charts and calendars, wikis, forums, time tracking and role-based access control across multiple projects. This package runs it with the built-in SQLite database, suited to individuals and small teams."
+release_note = "1. Initial release."
+important = "The first start prepares the database and can take several minutes. Default login: admin / admin; Redmine asks for a new password at the first sign-in. Then load the default configuration under Administration. Projects are readable without login unless you tick Authentication required under Administration, Settings, Authentication. E-mail sending is not configured in this package. Community package, not affiliated with the Redmine project. Redmine is open-source software under the GPL-2.0-or-later license."
+
+[pl-pl]
+name = "Redmine"
+auth = "yyy"
+descript = "Redmine is a flexible project management web application. It offers issue tracking, Gantt charts and calendars, wikis, forums, time tracking and role-based access control across multiple projects. This package runs it with the built-in SQLite database, suited to individuals and small teams."
+release_note = "1. Initial release."
+important = "The first start prepares the database and can take several minutes. Default login: admin / admin; Redmine asks for a new password at the first sign-in. Then load the default configuration under Administration. Projects are readable without login unless you tick Authentication required under Administration, Settings, Authentication. E-mail sending is not configured in this package. Community package, not affiliated with the Redmine project. Redmine is open-source software under the GPL-2.0-or-later license."
+
+[tr-tr]
+name = "Redmine"
+auth = "yyy"
+descript = "Redmine is a flexible project management web application. It offers issue tracking, Gantt charts and calendars, wikis, forums, time tracking and role-based access control across multiple projects. This package runs it with the built-in SQLite database, suited to individuals and small teams."
+release_note = "1. Initial release."
+important = "The first start prepares the database and can take several minutes. Default login: admin / admin; Redmine asks for a new password at the first sign-in. Then load the default configuration under Administration. Projects are readable without login unless you tick Authentication required under Administration, Settings, Authentication. E-mail sending is not configured in this package. Community package, not affiliated with the Redmine project. Redmine is open-source software under the GPL-2.0-or-later license."
+
+[ru-ru]
+name = "Redmine"
+auth = "yyy"
+descript = "Redmine is a flexible project management web application. It offers issue tracking, Gantt charts and calendars, wikis, forums, time tracking and role-based access control across multiple projects. This package runs it with the built-in SQLite database, suited to individuals and small teams."
+release_note = "1. Initial release."
+important = "The first start prepares the database and can take several minutes. Default login: admin / admin; Redmine asks for a new password at the first sign-in. Then load the default configuration under Administration. Projects are readable without login unless you tick Authentication required under Administration, Settings, Authentication. E-mail sending is not configured in this package. Community package, not affiliated with the Redmine project. Redmine is open-source software under the GPL-2.0-or-later license."
+
+[pt-pt]
+name = "Redmine"
+auth = "yyy"
+descript = "Redmine is a flexible project management web application. It offers issue tracking, Gantt charts and calendars, wikis, forums, time tracking and role-based access control across multiple projects. This package runs it with the built-in SQLite database, suited to individuals and small teams."
+release_note = "1. Initial release."
+important = "The first start prepares the database and can take several minutes. Default login: admin / admin; Redmine asks for a new password at the first sign-in. Then load the default configuration under Administration. Projects are readable without login unless you tick Authentication required under Administration, Settings, Authentication. E-mail sending is not configured in this package. Community package, not affiliated with the Redmine project. Redmine is open-source software under the GPL-2.0-or-later license."
+
+[cs-cz]
+name = "Redmine"
+auth = "yyy"
+descript = "Redmine is a flexible project management web application. It offers issue tracking, Gantt charts and calendars, wikis, forums, time tracking and role-based access control across multiple projects. This package runs it with the built-in SQLite database, suited to individuals and small teams."
+release_note = "1. Initial release."
+important = "The first start prepares the database and can take several minutes. Default login: admin / admin; Redmine asks for a new password at the first sign-in. Then load the default configuration under Administration. Projects are readable without login unless you tick Authentication required under Administration, Settings, Authentication. E-mail sending is not configured in this package. Community package, not affiliated with the Redmine project. Redmine is open-source software under the GPL-2.0-or-later license."
+
+[da-dk]
+name = "Redmine"
+auth = "yyy"
+descript = "Redmine is a flexible project management web application. It offers issue tracking, Gantt charts and calendars, wikis, forums, time tracking and role-based access control across multiple projects. This package runs it with the built-in SQLite database, suited to individuals and small teams."
+release_note = "1. Initial release."
+important = "The first start prepares the database and can take several minutes. Default login: admin / admin; Redmine asks for a new password at the first sign-in. Then load the default configuration under Administration. Projects are readable without login unless you tick Authentication required under Administration, Settings, Authentication. E-mail sending is not configured in this package. Community package, not affiliated with the Redmine project. Redmine is open-source software under the GPL-2.0-or-later license."
+
+[nl-nl]
+name = "Redmine"
+auth = "yyy"
+descript = "Redmine is a flexible project management web application. It offers issue tracking, Gantt charts and calendars, wikis, forums, time tracking and role-based access control across multiple projects. This package runs it with the built-in SQLite database, suited to individuals and small teams."
+release_note = "1. Initial release."
+important = "The first start prepares the database and can take several minutes. Default login: admin / admin; Redmine asks for a new password at the first sign-in. Then load the default configuration under Administration. Projects are readable without login unless you tick Authentication required under Administration, Settings, Authentication. E-mail sending is not configured in this package. Community package, not affiliated with the Redmine project. Redmine is open-source software under the GPL-2.0-or-later license."
+
+[nb-no]
+name = "Redmine"
+auth = "yyy"
+descript = "Redmine is a flexible project management web application. It offers issue tracking, Gantt charts and calendars, wikis, forums, time tracking and role-based access control across multiple projects. This package runs it with the built-in SQLite database, suited to individuals and small teams."
+release_note = "1. Initial release."
+important = "The first start prepares the database and can take several minutes. Default login: admin / admin; Redmine asks for a new password at the first sign-in. Then load the default configuration under Administration. Projects are readable without login unless you tick Authentication required under Administration, Settings, Authentication. E-mail sending is not configured in this package. Community package, not affiliated with the Redmine project. Redmine is open-source software under the GPL-2.0-or-later license."
+
+[sv-se]
+name = "Redmine"
+auth = "yyy"
+descript = "Redmine is a flexible project management web application. It offers issue tracking, Gantt charts and calendars, wikis, forums, time tracking and role-based access control across multiple projects. This package runs it with the built-in SQLite database, suited to individuals and small teams."
+release_note = "1. Initial release."
+important = "The first start prepares the database and can take several minutes. Default login: admin / admin; Redmine asks for a new password at the first sign-in. Then load the default configuration under Administration. Projects are readable without login unless you tick Authentication required under Administration, Settings, Authentication. E-mail sending is not configured in this package. Community package, not affiliated with the Redmine project. Redmine is open-source software under the GPL-2.0-or-later license."
+
+[el-gr]
+name = "Redmine"
+auth = "yyy"
+descript = "Redmine is a flexible project management web application. It offers issue tracking, Gantt charts and calendars, wikis, forums, time tracking and role-based access control across multiple projects. This package runs it with the built-in SQLite database, suited to individuals and small teams."
+release_note = "1. Initial release."
+important = "The first start prepares the database and can take several minutes. Default login: admin / admin; Redmine asks for a new password at the first sign-in. Then load the default configuration under Administration. Projects are readable without login unless you tick Authentication required under Administration, Settings, Authentication. E-mail sending is not configured in this package. Community package, not affiliated with the Redmine project. Redmine is open-source software under the GPL-2.0-or-later license."
+
+[ro-ro]
+name = "Redmine"
+auth = "yyy"
+descript = "Redmine is a flexible project management web application. It offers issue tracking, Gantt charts and calendars, wikis, forums, time tracking and role-based access control across multiple projects. This package runs it with the built-in SQLite database, suited to individuals and small teams."
+release_note = "1. Initial release."
+important = "The first start prepares the database and can take several minutes. Default login: admin / admin; Redmine asks for a new password at the first sign-in. Then load the default configuration under Administration. Projects are readable without login unless you tick Authentication required under Administration, Settings, Authentication. E-mail sending is not configured in this package. Community package, not affiliated with the Redmine project. Redmine is open-source software under the GPL-2.0-or-later license."
+
+[th-th]
+name = "Redmine"
+auth = "yyy"
+descript = "Redmine is a flexible project management web application. It offers issue tracking, Gantt charts and calendars, wikis, forums, time tracking and role-based access control across multiple projects. This package runs it with the built-in SQLite database, suited to individuals and small teams."
+release_note = "1. Initial release."
+important = "The first start prepares the database and can take several minutes. Default login: admin / admin; Redmine asks for a new password at the first sign-in. Then load the default configuration under Administration. Projects are readable without login unless you tick Authentication required under Administration, Settings, Authentication. E-mail sending is not configured in this package. Community package, not affiliated with the Redmine project. Redmine is open-source software under the GPL-2.0-or-later license."
+
+[vi-vn]
+name = "Redmine"
+auth = "yyy"
+descript = "Redmine is a flexible project management web application. It offers issue tracking, Gantt charts and calendars, wikis, forums, time tracking and role-based access control across multiple projects. This package runs it with the built-in SQLite database, suited to individuals and small teams."
+release_note = "1. Initial release."
+important = "The first start prepares the database and can take several minutes. Default login: admin / admin; Redmine asks for a new password at the first sign-in. Then load the default configuration under Administration. Projects are readable without login unless you tick Authentication required under Administration, Settings, Authentication. E-mail sending is not configured in this package. Community package, not affiliated with the Redmine project. Redmine is open-source software under the GPL-2.0-or-later license."
+
+[id-id]
+name = "Redmine"
+auth = "yyy"
+descript = "Redmine is a flexible project management web application. It offers issue tracking, Gantt charts and calendars, wikis, forums, time tracking and role-based access control across multiple projects. This package runs it with the built-in SQLite database, suited to individuals and small teams."
+release_note = "1. Initial release."
+important = "The first start prepares the database and can take several minutes. Default login: admin / admin; Redmine asks for a new password at the first sign-in. Then load the default configuration under Administration. Projects are readable without login unless you tick Authentication required under Administration, Settings, Authentication. E-mail sending is not configured in this package. Community package, not affiliated with the Redmine project. Redmine is open-source software under the GPL-2.0-or-later license."
+
+[ar-sa]
+name = "Redmine"
+auth = "yyy"
+descript = "Redmine is a flexible project management web application. It offers issue tracking, Gantt charts and calendars, wikis, forums, time tracking and role-based access control across multiple projects. This package runs it with the built-in SQLite database, suited to individuals and small teams."
+release_note = "1. Initial release."
+important = "The first start prepares the database and can take several minutes. Default login: admin / admin; Redmine asks for a new password at the first sign-in. Then load the default configuration under Administration. Projects are readable without login unless you tick Authentication required under Administration, Settings, Authentication. E-mail sending is not configured in this package. Community package, not affiliated with the Redmine project. Redmine is open-source software under the GPL-2.0-or-later license."
+
+[he-il]
+name = "Redmine"
+auth = "yyy"
+descript = "Redmine is a flexible project management web application. It offers issue tracking, Gantt charts and calendars, wikis, forums, time tracking and role-based access control across multiple projects. This package runs it with the built-in SQLite database, suited to individuals and small teams."
+release_note = "1. Initial release."
+important = "The first start prepares the database and can take several minutes. Default login: admin / admin; Redmine asks for a new password at the first sign-in. Then load the default configuration under Administration. Projects are readable without login unless you tick Authentication required under Administration, Settings, Authentication. E-mail sending is not configured in this package. Community package, not affiliated with the Redmine project. Redmine is open-source software under the GPL-2.0-or-later license."

@@ -1,0 +1,26 @@
+version: "3.8"
+
+services:
+  yyy-redmine:
+    image: redmine:6.1.7-alpine3.24
+    container_name: yyy-redmine
+    restart: unless-stopped
+    user: "999:1000"
+    volumes:
+      - /Volume1/DockerAppData/yyy-redmine/files:/usr/src/redmine/files
+      - /Volume1/DockerAppData/yyy-redmine/sqlite:/usr/src/redmine/sqlite
+    ports:
+      - "13380:3000"
+    environment:
+      - TZ=${TZ:-Asia/Shanghai}
+    healthcheck:
+      test: ["CMD-SHELL","wget -q -O /dev/null http://127.0.0.1:3000/ || exit 1"]
+      interval: 30s
+      timeout: 15s
+      retries: 5
+      start_period: 300s
+
+x-app-meta:
+  web:
+    port: 13380
+    protocol: http
